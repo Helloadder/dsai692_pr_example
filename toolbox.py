@@ -41,3 +41,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+
+
+
+def initials(text):
+
+    return "".join(w[0].upper() for w in text.split() if w)
